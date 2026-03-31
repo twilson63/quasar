@@ -1,0 +1,36 @@
+# Dependencies
+node_modules
+.pnpm-debug.log
+
+# Build outputs
+.next
+out
+build
+dist
+
+# Development
+.env*.local
+.env
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.gitignore
+
+# Testing
+coverage
+.nyc_output
+
+# Misc
+*.log
+npm-debug.log*
+.vercel
